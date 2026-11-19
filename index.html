@@ -473,13 +473,16 @@
     /* Academy name is the hero title; the theme is a smaller subtitle. */
     .hero h1.hero-academy-title{font-family:var(--number);font-size:clamp(50px,5.6vw,78px);font-weight:400;letter-spacing:.025em;line-height:1.15;display:flex;align-items:baseline;gap:.28em;flex-wrap:nowrap;margin:0 0 15px}
     .hero-academy-title span{display:block;white-space:nowrap}
-    .hero-theme{font-family:var(--serif);font-size:20px;line-height:1.8;letter-spacing:.08em;color:#e0dbcf;margin:0 0 25px}
-    .hero-theme+.hero-copy{margin-top:0}
+    .hero-theme{font-family:var(--serif);font-size:26px;line-height:1.7;letter-spacing:.06em;color:#f3f1ea;margin:0 0 12px}
+    .hero-theme .phrase,.hero-subcopy .phrase{display:inline-block}
+    .hero-subcopy{font-size:15px;line-height:1.95;letter-spacing:.05em;color:#d8d5cc;margin:0 0 28px}
+    .hero-theme+.hero-copy,.hero-subcopy+.hero-copy{margin-top:0}
     @media(max-width:760px){
       .hero h1.hero-academy-title{font-size:clamp(36px,12.8vw,62px);line-height:1.08;letter-spacing:.025em;flex-direction:column;align-items:flex-start;gap:6px;margin-bottom:15px}
-      .hero-theme{font-size:17px;line-height:1.8;letter-spacing:.06em;margin-bottom:22px}
+      .hero-theme{font-size:20px;line-height:1.75;letter-spacing:.04em;margin-bottom:10px}
+      .hero-subcopy{font-size:13px;line-height:1.9;letter-spacing:.03em;margin-bottom:22px}
     }
-    @media print{.hero h1.hero-academy-title{font-size:45px}.hero-theme{font-size:16px}}
+    @media print{.hero h1.hero-academy-title{font-size:45px}.hero-theme{font-size:18px}.hero-subcopy{font-size:12px}}
     .audience{padding-block:82px 78px;background:#f0f1ed;border-bottom:1px solid #d9dcd4}
     .audience-layout{display:grid;grid-template-columns:.72fr 1.28fr;gap:72px;align-items:start}
     .audience-intro .eyebrow{display:flex;align-items:center;gap:16px;color:#62665e;font-size:11px;letter-spacing:.2em}
@@ -557,6 +560,16 @@
     }
     @media(max-width:380px){.benefits-intro h2,.practice-chapter .practice-heading h2{font-size:29px}.practice-chapter .flow-copy h3{font-size:19px}}
     @media print{.benefits{padding-block:40px}.benefits-overview{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;break-inside:avoid}.benefit-summary h3{font-size:25px}.benefit-summary>p:last-child{font-size:12px}.curriculum-chapter{padding-bottom:30px}.materials>.wrap{padding-top:30px}.benefit-details summary{font-size:12px}}
+    .dialog-inner .line-add{display:flex;width:100%;margin-top:26px;padding:18px 22px;min-height:62px;background:#111;color:#fff;border:1px solid #111;font-size:14px;letter-spacing:.04em}
+    .dialog-inner .line-add:hover{background:#2b2b2b}
+    .dialog-inner .line-add+.link-line{margin-top:14px}
+    .zero-about{margin-top:38px;padding-left:20px;border-left:1px solid #b4a185;max-width:420px}
+    .zero-about p{font-size:14px;line-height:2.05;color:#55554d;margin:0}
+    .zero-about p+p{margin-top:14px}
+    .zero-about .nowrap{white-space:nowrap}
+    .zero-about .zero-about-lead{font-family:var(--serif);font-size:17px;line-height:1.95;color:#1b1b18}
+    .zero-about .zero-about-key{font-family:var(--serif);font-size:19px;line-height:1.85;color:#1b1b18;letter-spacing:.02em}
+    @media(max-width:760px){.zero-about{margin-top:28px;padding-left:16px;max-width:none}.zero-about p{font-size:14px}.zero-about .zero-about-lead{font-size:16px}.zero-about .zero-about-key{font-size:18px}}
     .pc-reading{display:none;background:#f7f7f3}
     .pc-reading-inner{padding-block:25px 27px;border-bottom:1px solid #d9d7cf}
     .pc-reading-copy{border-left:1px solid #b8aa92;padding-left:16px}
@@ -586,7 +599,8 @@
     <div class="wrap hero-inner">
       <p class="hero-intro">美容師のための、学びと実践のアカデミー</p>
       <h1 class="hero-academy-title"><span>MU ENRICH</span> <span>ACADEMY</span></h1>
-      <p class="hero-theme">テーマ「<span class="gold-word">潤す</span>」</p>
+      <p class="hero-theme"><span class="phrase">場所に左右されず、</span><span class="phrase"><span class="gold-word">価値</span>で選ばれる美容師へ。</span></p>
+      <p class="hero-subcopy"><span class="phrase">客単価と店販力を育てる、</span><span class="phrase">一人サロン・小規模サロンのための</span><span class="phrase">実践型経営アカデミー。</span></p>
       <p class="hero-copy">考え方を深め、良いものを知り、<br>自分の言葉で伝える。<br>そして、自分のサロンで実践する。</p>
       <div class="hero-metrics" aria-label="アカデミーで目指す3つのこと">
         <div class="hero-metric"><div class="metric-label">商品粗利益率</div><div class="metric-value">50<span class="unit">%</span><span class="above">以上</span></div><div class="target">を目指せる商品選び</div></div>
@@ -635,7 +649,7 @@
         <div class="section-head"><p class="eyebrow">FOUNDER / INSTRUCTOR</p><span class="section-no">02 / 誰から学ぶか</span></div>
         <div class="founder-layout">
           <figure class="founder-photo"><img src="assets/founder-portrait.jpeg" width="1474" height="1784" loading="lazy" alt="松原基起のポートレート"><figcaption>MU CREATIVE SALON<br>KORIYAMA, FUKUSHIMA</figcaption></figure>
-          <div class="founder-copy"><h2 id="founder-title">現場で、今も<br>実践しています。</h2><h3 class="founder-name">松原 基起</h3><p class="founder-role">MATSUBARA MOTOKI / MU CREATIVE SALON 代表</p><div class="founder-biography"><p class="opening">18歳から、美容師一筋。</p><p>東京でサロンワーク、撮影やコンテストに取り組み、郡山では店長・店舗運営などを経験。2025年、完全個室・一席・マンツーマンのMU CREATIVE SALONを開業しました。</p><p>独立をきっかけに、カウンセリング、商品理解、伝え方、数字を学び直し、自分のサロンで実践。その経験を、一人ひとりの現場に合わせて共有します。</p></div>
+          <div class="founder-copy"><h2 id="founder-title">現場で、今も<br>実践しています。</h2><h3 class="founder-name">松原 基起</h3><p class="founder-role">MATSUBARA MOTOKI / MU CREATIVE SALON 代表</p><div class="founder-biography"><p class="opening">18歳から、美容師一筋。</p><p>東京でサロンワーク、撮影やコンテストに取り組み、郡山では店長・店舗運営などを経験。2025年、完全個室・一席・マンツーマンのMU CREATIVE SALONを開業しました。</p><p>独立をきっかけに、カウンセリング、商品理解、伝え方、数字を学び直し、自分のサロンで実践。その経験を、あなたの現場に合わせて共有します。</p></div>
             <div class="founder-results"><div class="founder-result"><p class="result-label">最高月間技術売上</p><p class="value">150<span>万円</span></p></div><div class="founder-result"><p class="result-label">月間平均店販売上</p><p class="value">38<span>万円</span></p></div></div><p class="small">1人営業の代表本人の実績です。<br>受講生の実績や、受講による成果を示す数値ではありません。</p><a class="link-line" href="#learn">アカデミーで学べることへ<span class="arrow" aria-hidden="true">↘</span></a>
           </div>
         </div>
@@ -676,7 +690,7 @@
     <section class="chapter learn practice-chapter" id="practice" aria-labelledby="practice-title">
       <div class="wrap">
         <div class="section-head"><p class="eyebrow">LEARN & PRACTICE</p><span class="section-no">05 / 学びを、現場へ</span></div>
-        <div class="practice"><div class="practice-heading"><h2 id="practice-title">学びから結果までの流れ</h2><p>学んで終わりではなく、現場で試し、数字で振り返る。<br>一人ひとりのサロンに合わせて、実践を支えます。</p></div><ol class="learning-flow"><li><span class="flow-kanji">起</span><div class="flow-copy"><h3>入塾・マインドセット</h3><p>商品を伝える前に、<br>考え方を深め、目標を明確にします。</p></div></li><li><span class="flow-kanji">承</span><div class="flow-copy"><h3>知る・学ぶ・アウトプット</h3><p>商品や伝え方を学び、<br>自分の言葉に落とし込みます。</p></div></li><li><span class="flow-kanji">転</span><div class="flow-copy"><h3>現場で実践・数字で確認</h3><p>サロンワークで実践し、<br>日報や月報を通して改善します。</p></div></li><li><span class="flow-kanji">結</span><div class="flow-copy"><h3>結果・利益・信頼・再現性へ</h3><p>生まれた成果を一度きりで終わらせず、<br>続けられる形にします。</p></div></li></ol></div>
+        <div class="practice"><div class="practice-heading"><h2 id="practice-title">学びから結果までの流れ</h2><p>学んで終わりではなく、現場で試し、数字で振り返る。<br>あなたのサロンに合わせて、実践を支えます。</p></div><ol class="learning-flow"><li><span class="flow-kanji">起</span><div class="flow-copy"><h3>入塾・マインドセット</h3><p>商品を伝える前に、<br>考え方を深め、目標を明確にします。</p></div></li><li><span class="flow-kanji">承</span><div class="flow-copy"><h3>知る・学ぶ・アウトプット</h3><p>商品や伝え方を学び、<br>自分の言葉に落とし込みます。</p></div></li><li><span class="flow-kanji">転</span><div class="flow-copy"><h3>現場で実践・数字で確認</h3><p>サロンワークで実践し、<br>日報や月報を通して改善します。</p></div></li><li><span class="flow-kanji">結</span><div class="flow-copy"><h3>結果・利益・信頼・再現性へ</h3><p>生まれた成果を一度きりで終わらせず、<br>続けられる形にします。</p></div></li><li><span class="flow-kanji">成</span><div class="flow-copy"><h3>成長・価値で選ばれる美容師へ</h3><p>積み重ねた実践を自分の強みに育て、<br>場所に左右されず選ばれる存在へ。</p></div></li></ol></div>
         <div class="support-line"><h3>一緒に取り組むこと</h3><p>商品選び・メニューづくり・カウンセリング・日報と数字の振り返り。コンテンツとZoomでの相談を通じて実践を支えます。信頼するメーカー様・ディーラー様の紹介は、東日本または東北を中心にご案内します。</p></div><a class="link-line" href="#zero">0期生の募集概要を見る<span class="arrow" aria-hidden="true">↗</span></a>
       </div>
     </section>
@@ -688,7 +702,7 @@
       </div>
     </section>
     <section class="chapter zero" id="zero" aria-labelledby="zero-title">
-      <div class="wrap"><div class="section-head"><p class="eyebrow">ZERO CLASS / 2027 APRIL</p><span class="section-no">07 / 最初の3名と</span></div><div class="zero-intro"><div class="zero-word" aria-hidden="true">ZERO<span>CLASS</span><small>MU ENRICH ACADEMY / 0期</small></div><div class="zero-copy"><h2 id="zero-title">最初の3名と、<br>学びと実践の土台をつくる。</h2><p class="lede">少人数で、一人ひとりの現場と向き合う。<br>学んだことを実践し、変化を共有しながら、<br>このアカデミーを一緒に育てていきます。</p><dl class="zero-info"><div><dt>開始予定</dt><dd>2027年4月</dd></div><div><dt>募集人数</dt><dd>0期生 3名</dd></div><div><dt>応募締切</dt><dd>2027年3月20日</dd></div><div><dt>対象地域</dt><dd>東日本または東北を中心</dd></div><div><dt>学び方</dt><dd>コンテンツ・Zoom相談・実践サポート</dd></div><div><dt>受講の形</dt><dd>学びと実践に継続して取り組む形式</dd></div><div><dt>料金・条件</dt><dd>個別説明・面談時にご案内</dd></div></dl></div></div>
+      <div class="wrap"><div class="section-head"><p class="eyebrow">ZERO CLASS / 2027 APRIL</p><span class="section-no">07 / 最初の3名と</span></div><div class="zero-intro"><div class="zero-side"><div class="zero-word" aria-hidden="true">ZERO<span>CLASS</span><small>MU ENRICH ACADEMY / 0期</small></div><div class="zero-about"><p class="zero-about-lead"><span class="nowrap">ZERO CLASS</span>とは、<span class="nowrap">MU ENRICH ACADEMY</span>の原点となる特別な0期生。</p><p>まだ完成されていないからこそ、何もないゼロの状態から挑戦し、試行錯誤を重ねながら、仲間と共に新しい価値や仕組みを創り上げていく。</p><p>0期生は、単なる最初の受講生ではありません。これからの<span class="nowrap">MU ENRICH ACADEMY</span>の土台を築き、その歴史を共に創る特別な存在です。</p><p class="zero-about-key">「学ぶ側」から「創り上げる側」へ。</p><p>ZERO CLASSだからこそ経験できる、最初で特別なステージ。</p></div></div><div class="zero-copy"><h2 id="zero-title">最初の3名と、<br>学びと実践の土台をつくる。</h2><p class="lede">少人数で、あなたの現場と向き合う。<br>学んだことを実践し、変化を共有しながら、<br>このアカデミーを一緒に育てていきます。</p><dl class="zero-info"><div><dt>開始予定</dt><dd>2027年4月</dd></div><div><dt>募集人数</dt><dd>0期生 3名</dd></div><div><dt>応募締切</dt><dd>2027年3月20日</dd></div><div><dt>対象地域</dt><dd>東日本または東北を中心</dd></div><div><dt>学び方</dt><dd>コンテンツ・Zoom相談・実践サポート</dd></div><div><dt>受講の形</dt><dd>学びと実践に継続して取り組む形式</dd></div><div><dt>料金・条件</dt><dd>個別説明・面談時にご案内</dd></div></dl></div></div>
         <div class="entry-conditions"><div><h3>一緒に実践を<br>続けられる方へ。</h3></div><div><ul class="condition-list"><li>提出物をしっかり提出し、必要な数字を共有できる方</li><li>学んだ内容を実際のサロンワークで行動に移せる方</li><li>振り返りと改善を継続して取り組める方</li></ul><p class="condition-note">基準に満たない場合も、ご相談ください。<br>現在の状況や目標を伺い、個別面談で参加を確認します。</p></div></div>
         <div class="faq"><h3>よくあるご質問</h3><details class="faq-item"><summary>料金や商品導入について、いつ確認できますか？</summary><p class="answer">個別説明・面談時に、受講料金、継続条件、商品や商材の導入に関わる費用などをご案内します。内容を確認してから、双方で参加を決定します。</p></details><details class="faq-item"><summary>今の売上が目安に届かなくても、相談できますか？</summary><p class="answer">ご相談いただけます。現在の状況や目標に加え、日報と現場での実践を継続できるかを、個別に確認します。</p></details><details class="faq-item"><summary>案内を受け取ると、入塾が決まりますか？</summary><p class="answer">案内の受け取りだけで参加は決まりません。個別説明・面談を経て、双方の確認後に参加を決定します。先着順ではありません。</p></details></div>
       </div>
@@ -703,7 +717,7 @@
     <div class="material-sheet-viewport" id="material-sheet-viewport" tabindex="0" aria-label="教材画像。拡大時は左右にスクロールできます"><img src="assets/homecare-salon-original-guide.svg" width="1536" height="864" loading="lazy" alt="お客様と育てるホームケアの習慣。ご自身のサロンのオリジナルシャンプーとトリートメントの2本セット。無料サンプル、使用、容量の提案、再購入までの実践例"></div>
     <div class="material-dialog-bottom"><p>松原が独自に制作した、アカデミーのオリジナル教材です。</p><span id="material-view-hint">拡大表示では、左右に動かして読めます。</span></div>
   </dialog>
-  <dialog class="contact-dialog" id="contact-dialog" aria-labelledby="contact-title"><button type="button" class="dialog-close" data-close aria-label="閉じる">×</button><div class="dialog-inner"><p class="eyebrow">ZERO CLASS / INFORMATION</p><h2 id="contact-title">ご案内の受け取りについて</h2><p>学びの内容、料金、参加条件と、現在の状況や目標を、個別説明・面談で確認します。案内の受け取りだけで参加は決まりません。</p><p class="contact-unavailable">この確認用ページでは、公式LINEへのリンクはまだ接続されていません。</p><button class="link-line" type="button" data-close>ページに戻る<span class="arrow" aria-hidden="true">↘</span></button></div></dialog>
+  <dialog class="contact-dialog" id="contact-dialog" aria-labelledby="contact-title"><button type="button" class="dialog-close" data-close aria-label="閉じる">×</button><div class="dialog-inner"><p class="eyebrow">ZERO CLASS / INFORMATION</p><h2 id="contact-title">ご案内の受け取りについて</h2><p>学びの内容、料金、参加条件と、現在の状況や目標を、個別説明・面談で確認します。案内の受け取りだけで参加は決まりません。</p><a class="link-line line-add" href="https://line.me/R/ti/p/@677ffxbb" target="_blank" rel="noopener">公式LINEで友だち追加する<span class="arrow" aria-hidden="true">↗</span></a><button class="link-line" type="button" data-close>ページに戻る<span class="arrow" aria-hidden="true">↘</span></button></div></dialog>
   <dialog class="contact-dialog pc-reading-dialog" id="pc-reading-dialog" aria-labelledby="pc-reading-dialog-title">
     <button type="button" class="dialog-close" data-close aria-label="PCで見る案内を閉じる">×</button>
     <div class="dialog-inner"><p class="eyebrow" lang="en">READ ON YOUR PC</p><h2 id="pc-reading-dialog-title">あとでPCで見る</h2><p>PCでも使っているメールやメモ・チャットに、このページのリンクを残せます。</p>
