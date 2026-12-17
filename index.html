@@ -330,7 +330,7 @@
     .material-view-controls button[aria-pressed=true]{background:#f4f4e9;color:#161616}
     .material-sheet-viewport{overflow:auto;max-height:calc(100svh - 190px);background:#fff;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
     .material-sheet-viewport img{display:block;width:100%;max-width:none;height:auto}
-    .material-sheet-viewport.is-zoomed img{width:1536px;min-width:1536px}
+    .material-sheet-viewport.is-zoomed img{width:var(--zoom-w,1536px);min-width:var(--zoom-w,1536px)}
     .material-dialog-bottom{padding:16px 25px 19px;font-size:12px;line-height:1.95;color:#cecebf;display:flex;gap:25px;justify-content:space-between;align-items:start}
     .material-dialog-bottom p{margin:0}
     .material-dialog-bottom span{color:#e1d5bd;white-space:nowrap}
@@ -601,7 +601,7 @@
     @media(max-width:760px){.founder-results-lead{font-size:15px;letter-spacing:.03em}}
     @media(max-width:380px){.founder-result .value{font-size:42px}.founder-result .value span{font-size:14px}.founder-result .before{font-size:14px}}
     .career-photo{display:block;height:auto;aspect-ratio:auto;object-fit:cover;background:none}
-  .roadmap{margin-top:56px;border-bottom:1px solid #ffffff33}.roadmap>.roadmap-summary{display:flex;align-items:center;justify-content:space-between;gap:20px;list-style:none;cursor:pointer;padding:18px 0}.roadmap>.roadmap-summary::-webkit-details-marker{display:none}.roadmap>.roadmap-summary:after{content:"＋";flex-shrink:0;font-size:26px;line-height:1;color:#c5ab84}.roadmap[open]>.roadmap-summary:after{content:"−"}.roadmap-title{font-size:clamp(22px,2.6vw,30px);line-height:1.7;letter-spacing:.04em;margin:0}.roadmap-body{padding:8px 0 24px}.roadmap-image{width:100%;height:auto;border-radius:4px}.roadmap-details{margin-top:20px;border-block:1px solid #ffffff33}.roadmap-details summary{display:flex;align-items:center;justify-content:space-between;gap:20px;list-style:none;cursor:pointer;padding:18px 0;font-size:14px;line-height:1.9;color:#e0dfd5}.roadmap-details summary::-webkit-details-marker{display:none}.roadmap-details summary:after{content:"＋";flex-shrink:0;font-size:20px;line-height:1;color:#c5ab84}.roadmap-details[open] summary:after{content:"−"}.roadmap-details p{font-size:14px;line-height:2;color:#d2d1c7;margin:0;padding:0 0 20px}@media(max-width:760px){.roadmap{margin-top:40px}.roadmap-details summary,.roadmap-details p{font-size:13px}}.founder-photo-mobile{display:none}@media(max-width:760px){.founder-layout>.founder-photo{display:none}.founder-photo.founder-photo-mobile{display:block;margin:0 0 24px}}.academy-goals{margin:48px 0 0}.academy-goals img{display:block;width:100%;height:auto}@media(max-width:760px){.academy-goals{margin-top:36px}}</style>
+  .roadmap{margin-top:56px;border-bottom:1px solid #ffffff33}.roadmap>.roadmap-summary{display:flex;align-items:center;justify-content:space-between;gap:20px;list-style:none;cursor:pointer;padding:18px 0}.roadmap>.roadmap-summary::-webkit-details-marker{display:none}.roadmap>.roadmap-summary:after{content:"＋";flex-shrink:0;font-size:26px;line-height:1;color:#c5ab84}.roadmap[open]>.roadmap-summary:after{content:"−"}.roadmap-title{font-size:clamp(22px,2.6vw,30px);line-height:1.7;letter-spacing:.04em;margin:0}.roadmap-body{padding:8px 0 24px}.roadmap-image{width:100%;height:auto;border-radius:4px}.roadmap-details{margin-top:20px;border-block:1px solid #ffffff33}.roadmap-details summary{display:flex;align-items:center;justify-content:space-between;gap:20px;list-style:none;cursor:pointer;padding:18px 0;font-size:14px;line-height:1.9;color:#e0dfd5}.roadmap-details summary::-webkit-details-marker{display:none}.roadmap-details summary:after{content:"＋";flex-shrink:0;font-size:20px;line-height:1;color:#c5ab84}.roadmap-details[open] summary:after{content:"−"}.roadmap-details p{font-size:14px;line-height:2;color:#d2d1c7;margin:0;padding:0 0 20px}@media(max-width:760px){.roadmap{margin-top:40px}.roadmap-details summary,.roadmap-details p{font-size:13px}}.founder-photo-mobile{display:none}@media(max-width:760px){.founder-layout>.founder-photo{display:none}.founder-photo.founder-photo-mobile{display:block;margin:0 0 24px}}.academy-goals{margin:48px 0 0}.academy-goals img{display:block;width:100%;height:auto}.academy-zoom{position:relative}.academy-zoom:after{content:"タップで拡大 ↗";position:absolute;right:10px;bottom:10px;padding:6px 11px;background:#141414cc;color:#f3f3ea;font-size:11px;line-height:1.4;letter-spacing:.04em;border-radius:2px;pointer-events:none}@media(hover:hover){.academy-zoom:after{content:"クリックで拡大 ↗"}}@media(max-width:760px){.academy-goals{margin-top:36px}}</style>
 </head>
 <body>
   <a class="skip" href="#main">本文へ移動</a>
@@ -699,8 +699,8 @@
           <li><span class="material-step-no">03</span><div><h4>容量を提案する</h4><p>使用量と予算に合わせて、500mlなどの容量を案内する。</p></div></li>
           <li><span class="material-step-no">04</span><div><h4>再購入を支える</h4><p>使うペースを伺い、続けやすいサイズと購入のタイミングを考える。</p></div></li>
         </ol>
-        <figure class="academy-goals"><img src="assets/academy-goals.jpg" width="1179" height="545" loading="lazy" alt="このアカデミーで目指すこと：月平均店販売上 10万円（シャンプー・トリートメントから）→20万円（頭皮ケアやスキンケアも）→30万円（美容器具まで提案の幅を広げる）。技術客単価の向上（受講前比）+2,000円→+3,500円→+6,000円。店販粗利益率 平均50%。サロンオリジナルのシャンプーをおすすめし、つくり方もお伝えします。"></figure>
-        <figure class="academy-goals academy-voice"><img src="assets/mama-voice.jpg" width="1239" height="1322" loading="lazy" alt="時短美容師さん・ママ美容師さんへ。こんな声がありました「私みたいに時短だと、そこまで店販を伸ばすのは難しそう…」。月30万円にこだわらなくていいんです。予約を増やさず、いつものお客様と一緒にご自宅で使う最適な商品を選んでいきます。月の店販売上10万円→月の粗利益5万円→年間の粗利益60万円、15万円→7.5万円→90万円（粗利益率50%で、同じ売上が12か月続いた場合の試算。受講料などの経費を引く前のサロンの粗利益）。家族との時間を大切にしながら、店販をもう一つの収益の柱に。松原からのメッセージ：働ける時間が限られている方にこそ、店販をおすすめしたい。"></figure>
+        <figure class="academy-goals"><button class="material-image-button academy-zoom" type="button" data-material-open="goals" aria-label="「このアカデミーで目指すこと」の画像を拡大して見る" aria-haspopup="dialog" aria-controls="material-dialog"><img src="assets/academy-goals.jpg" width="1179" height="545" loading="lazy" alt="このアカデミーで目指すこと：月平均店販売上 10万円（シャンプー・トリートメントから）→20万円（頭皮ケアやスキンケアも）→30万円（美容器具まで提案の幅を広げる）。技術客単価の向上（受講前比）+2,000円→+3,500円→+6,000円。店販粗利益率 平均50%。サロンオリジナルのシャンプーをおすすめし、つくり方もお伝えします。"></button></figure>
+        <figure class="academy-goals academy-voice"><button class="material-image-button academy-zoom" type="button" data-material-open="voice" aria-label="「こんな声がありました」の画像を拡大して見る" aria-haspopup="dialog" aria-controls="material-dialog"><img src="assets/mama-voice.jpg" width="1239" height="1322" loading="lazy" alt="時短美容師さん・ママ美容師さんへ。こんな声がありました「私みたいに時短だと、そこまで店販を伸ばすのは難しそう…」。月30万円にこだわらなくていいんです。予約を増やさず、いつものお客様と一緒にご自宅で使う最適な商品を選んでいきます。月の店販売上10万円→月の粗利益5万円→年間の粗利益60万円、15万円→7.5万円→90万円（粗利益率50%で、同じ売上が12か月続いた場合の試算。受講料などの経費を引く前のサロンの粗利益）。家族との時間を大切にしながら、店販をもう一つの収益の柱に。松原からのメッセージ：働ける時間が限られている方にこそ、店販をおすすめしたい。"></button></figure>
       </div>
     </section>
     <section class="chapter learn practice-chapter" id="practice" aria-labelledby="practice-title">
@@ -776,8 +776,24 @@
           title: '店販教材例｜サロンオリジナル商品',
           src: 'assets/homecare-salon-original-guide.svg',
           alt: 'お客様と育てるホームケアの習慣。ご自身のサロンのオリジナルシャンプーとトリートメントの2本セット。無料サンプル、使用、容量の提案、再購入までの実践例。'
+        },
+        goals: {
+          title: 'このアカデミーで目指すこと',
+          src: 'assets/academy-goals.jpg',
+          zoom: '1800px',
+          note: 'MU ENRICH ACADEMY の目標の目安です。',
+          alt: document.querySelector('[data-material-open="goals"] img').alt
+        },
+        voice: {
+          title: 'こんな声がありました',
+          src: 'assets/mama-voice.jpg',
+          zoom: '1800px',
+          note: '粗利益率50%で、同じ売上が12か月続いた場合の試算です。',
+          alt: document.querySelector('[data-material-open="voice"] img').alt
         }
       };
+      const materialNote = document.querySelector('.material-dialog-bottom p');
+      const materialNoteDefault = materialNote.textContent;
       const setMaterialView = mode => {
         const zoomed = mode === 'zoom';
         viewport.classList.toggle('is-zoomed', zoomed);
@@ -825,6 +841,9 @@
         materialTitle.textContent = source.title;
         materialImage.src = source.src;
         materialImage.alt = source.alt;
+        materialImage.loading = 'eager';
+        viewport.style.setProperty('--zoom-w', source.zoom || '1536px');
+        materialNote.textContent = source.note || materialNoteDefault;
         setMaterialView('fit');
         open(material);
       }));
